@@ -1,0 +1,6 @@
+{
+  "name": "Reelbox",
+  "description": "A cinema-dark Android video player with standard playback controls, skip ±10s, volume slider, stream URL playback, and local device video library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
